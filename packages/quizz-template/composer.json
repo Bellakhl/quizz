@@ -1,0 +1,28 @@
+{
+    "name": "quizz-template/quizz",
+    "description": "Filament-based quiz library with AI support",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "filament/filament": "^4.0",
+        "livewire/livewire": "^3.0",
+        "laravel/framework": "^12.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "QuizzTemplate\\Quizz\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "QuizzTemplate\\Quizz\\QuizzServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
+
